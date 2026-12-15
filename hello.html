@@ -15,12 +15,18 @@
       color: white;
       text-align: center;
     }
+    button {
+      padding: 10px 16px;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>중앙고등학교 바이브코딩 시작!</h1>
     <p>내 이름: [허경욱]</p>
+    <button onclick="document.getElementById('message').hidden = false">오늘의 각오</button>
+    <p id="message" hidden>오늘도 1% 성장!</p>
   </main>
 </body>
 </html>
