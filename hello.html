@@ -27,6 +27,13 @@
     <p>내 이름: [허경욱]</p>
     <button onclick="document.getElementById('message').hidden = false">오늘의 각오</button>
     <p id="message" hidden>오늘도 1% 성장!</p>
+    <p id="count">누른 횟수: 0회</p>
   </main>
+  <script>
+    let count = 0;
+    document.querySelector('button').addEventListener('click', () => {
+      document.getElementById('count').textContent = `누른 횟수: ${++count}회`;
+    });
+  </script>
 </body>
 </html>
